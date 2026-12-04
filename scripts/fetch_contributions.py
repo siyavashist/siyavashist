@@ -27,7 +27,7 @@ from pathlib import Path
 import requests
 from bs4 import BeautifulSoup
 
-DEFAULT_USERNAME = "siyavashist67-glitch"
+DEFAULT_USERNAME = "siyavashist"
 CONTRIB_URL = "https://github.com/users/{username}/contributions"
 
 COUNT_RE = re.compile(r"(\d[\d,]*)\s+contributions?\s+on", re.IGNORECASE)
