@@ -1,5 +1,8 @@
 <div align="center">
+  
+<img src="./typing-banner-colors.svg" width="640" alt="HR Coordinator, Talent Acquisition. Psychology Honours, York University. People Analytics and HR Systems." />
 
+<br>
 <a href="https://learner.mycreds.ca/sharelink/b6d437d9-bb49-4585-ab31-8e6ecf4e1d77/836d9f42-fc93-4349-acd0-2e9bfc6dd691"><img src="./cards/badge-york.svg" alt="York University, Cum Laude" /></a>
 <img src="./cards/badge-location.svg" alt="Toronto, Ontario, Canada" />
 <a href="mailto:siyavashist67@gmail.com"><img src="./cards/badge-email.svg" alt="Email" /></a>
@@ -7,12 +10,8 @@
 
 <br>
 
-<img src="./hero.webp" width="470" alt="Animated illustration of Siya at her desk with a coffee, headphones and a laptop" />
-<img src="./info-card.svg" width="550" alt="Terminal card: role, focus, stack, highlights and location" />
-
-<br>
-
-<img src="./typing-banner-colors.svg" width="640" alt="HR Coordinator, Talent Acquisition. Psychology Honours, York University. People Analytics and HR Systems." />
+<img src="./hero.webp" width="450" alt="Animated illustration of Siya at her desk with a coffee, headphones and a laptop" />
+<img src="./info-card.svg" width="557" alt="Terminal card: role, focus, stack, highlights and location" />
 
 <br>
 
