@@ -20,7 +20,7 @@
           fill="#c9d1d9" text-anchor="middle">neofetch</text>
 
     <!-- prompt line -->
-    <text x="28" y="72" font-family="'SF Mono','Consolas','Menlo',monospace" font-size="14" fill="#58a6ff" font-weight="bold">siyavashist67@github</text>
+    <text x="28" y="72" font-family="'SF Mono','Consolas','Menlo',monospace" font-size="14" fill="#58a6ff" font-weight="bold">siyavashist@github</text>
     <line x1="28" y1="80" x2="200"
           y2="80" stroke="#30363d" stroke-width="1" />
 
