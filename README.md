@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="./hero.webp" width="540" alt="Animated illustration of Siya at her desk with a coffee, headphones and a laptop" />
+<img src="./hero.webp" width="340" alt="Animated illustration of Siya at her desk with a coffee, headphones and a laptop" />
+<img src="./info-card.svg" width="428" alt="Terminal card: role, focus, stack, highlights and location" />
 
 <br>
 
@@ -12,10 +13,6 @@
 <br>
 
 <a href="#certifications">Certifications</a> &nbsp;·&nbsp; <a href="#projects">Projects</a> &nbsp;·&nbsp; <a href="#experience">Experience</a> &nbsp;·&nbsp; <a href="#skills">Skills</a> &nbsp;·&nbsp; <a href="#activity">Activity</a>
-
-<br><br>
-
-<img src="./info-card.svg" width="560" />
 
 </div>
 
