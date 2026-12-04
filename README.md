@@ -1,9 +1,9 @@
 <div align="center">
 
-<a href="https://learner.mycreds.ca/sharelink/b6d437d9-bb49-4585-ab31-8e6ecf4e1d77/836d9f42-fc93-4349-acd0-2e9bfc6dd691"><img src="https://img.shields.io/badge/York%20University-Cum%20Laude-D9A066?style=flat-square&labelColor=0B1220" /></a>
-<img src="https://img.shields.io/badge/Toronto-ON%2C%20Canada-E8A0A0?style=flat-square&labelColor=0B1220" />
-<a href="mailto:siyavashist67@gmail.com"><img src="https://img.shields.io/badge/Email-0B1220?style=flat-square&logo=gmail&logoColor=E8A0A0" /></a>
-<a href="https://www.linkedin.com/in/siyavashist"><img src="https://img.shields.io/badge/LinkedIn-9FC3E7?style=flat-square&logo=linkedin&logoColor=0B1220" alt="LinkedIn" /></a>
+<a href="https://learner.mycreds.ca/sharelink/b6d437d9-bb49-4585-ab31-8e6ecf4e1d77/836d9f42-fc93-4349-acd0-2e9bfc6dd691"><img src="./cards/badge-york.svg" alt="York University, Cum Laude" /></a>
+<img src="./cards/badge-location.svg" alt="Toronto, Ontario, Canada" />
+<a href="mailto:siyavashist67@gmail.com"><img src="./cards/badge-email.svg" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/siyavashist"><img src="./cards/badge-linkedin.svg" alt="LinkedIn" /></a>
 
 <br>
 
