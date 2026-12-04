@@ -17,7 +17,7 @@ Output:
 import os
 
 # ─── Content — edit this ────────────────────────────────────────────────────
-USERNAME = "siyavashist67"
+USERNAME = "siyavashist"
 HOSTNAME = "github"
 
 CARD_ROWS = [
