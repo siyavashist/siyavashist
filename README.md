@@ -1,29 +1,19 @@
 <div align="center">
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=4CC9F0&center=true&vCenter=true&width=650&lines=HR+Coordinator+%7C+Talent+Acquisition;Psychology+Honours+Graduate%2C+York+University;People+Analytics+%2B+HR+Technology" alt="Typing SVG" />
-</a>
-<br>
-<a href="https://learner.mycreds.ca/sharelink/b6d437d9-bb49-4585-ab31-8e6ecf4e1d77/836d9f42-fc93-4349-acd0-2e9bfc6dd691">
-  <img src="https://img.shields.io/badge/York%20University%20%7C%20Cum%20Laude%20%7C%20Deans%20Honour%20Roll-3A0CA3?style=for-the-badge" />
-</a>
-<img src="https://img.shields.io/badge/Toronto,%20ON%20%7C%20Canada-7209B7?style=for-the-badge&logo=googlemaps&logoColor=white" />
-<br>
-<a href="mailto:siyavashist67@gmail.com">
-  <img src="https://img.shields.io/badge/Email-F72585?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/siyavashist">
-  <img src="https://img.shields.io/badge/LinkedIn-7209B7?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://github.com/siyavashist">
-  <img src="https://img.shields.io/badge/GitHub-3A0CA3?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=HR+Coordinator+%7C+Talent+Acquisition;Psychology+Honours%2C+York+University;People+Analytics+%2B+HR+Systems" alt="Typing SVG" /></a>
+
 <br>
 
-<img src="https://img.shields.io/github/followers/siyavashist?style=for-the-badge&color=4361EE&logo=github&label=FOLLOWERS&labelColor=3A0CA3" />
-<img src="https://img.shields.io/github/stars/siyavashist/siyavashist?style=for-the-badge&color=4361EE&logo=github&label=STARS&labelColor=F72585" />
+<a href="https://learner.mycreds.ca/sharelink/b6d437d9-bb49-4585-ab31-8e6ecf4e1d77/836d9f42-fc93-4349-acd0-2e9bfc6dd691"><img src="https://img.shields.io/badge/York%20University-Cum%20Laude-1F6FEB?style=flat-square&labelColor=161B22" /></a>
+<img src="https://img.shields.io/badge/Toronto-ON%2C%20Canada-1F6FEB?style=flat-square&labelColor=161B22" />
+<a href="mailto:siyavashist67@gmail.com"><img src="https://img.shields.io/badge/Email-161B22?style=flat-square&logo=gmail&logoColor=58A6FF" /></a>
+<a href="https://www.linkedin.com/in/siyavashist"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logo=linkedin&logoColor=58A6FF" /></a>
 
-</div>
-<div align="center">
+<br><br>
+
+<a href="#skills">Skills</a> &nbsp;·&nbsp; <a href="#projects">Projects</a> &nbsp;·&nbsp; <a href="#experience">Experience</a> &nbsp;·&nbsp; <a href="#certifications">Certifications</a> &nbsp;·&nbsp; <a href="#activity">Activity</a>
+
+<br>
 
 ### `siyavashist ~ $ whoami`
 
@@ -33,277 +23,71 @@
     <td valign="top"><img src="./info-card.svg" width="520" /></td>
   </tr>
 </table>
-</div>
 
----
+</div>
 
 ## About
 
-I'm a recent Honours BA Psychology graduate from York University (Cum Laude, Dean's Honour Roll) moving into HR and Talent Acquisition, with a specific pull toward the data side of the function: people analytics, HR technology, and evidence-based hiring decisions rather than gut calls.
+Psychology Honours graduate from York University (Cum Laude, Dean's Honour Roll), moving into HR and Talent Acquisition. I bring research methods and data skills to HR work: clean records, clear reports, and evidence over gut calls.
 
-Four years of research methods training (regression, mediation analysis, experimental design) turned out to translate directly into HR analytics. Psychometrics connects to assessment design. Social and cognitive psychology inform bias-aware interviewing. I'm comfortable in R, Jamovi, and JASP from that training, and I've spent recent months getting hands-on with the tools an HR or People Analytics team actually runs on: Power BI, Tableau, Salesforce, and SAP ERP. Most recently I built a Python and SQL tool that reconciles HRIS, payroll, and benefit carrier data (see Featured Projects).
+**Open to:** HR Coordinator, HR Representative, Talent Acquisition, People Operations, and HR Analyst roles across the Greater Toronto Area.
 
-**Open to:** HR Coordinator, HR Representative, Talent Acquisition Coordinator, People Operations Coordinator, and HR Analyst roles across the Greater Toronto Area.
+## Skills
 
----
+| | |
+|---|---|
+| **HR operations** | Onboarding, employment documentation, employee records, HR reporting |
+| **Systems** | Workday HCM (foundational), SAP ERP, Salesforce, Zoho CRM, SharePoint |
+| **Data** | Python, SQL, Excel, Power BI, Tableau |
+| **Research** | R, Jamovi, JASP, regression, mediation analysis |
 
-## Tech Stack
+## Projects
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white&color=4361EE" />
-<img src="https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white&color=3A0CA3" />
-<img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white&color=F72585" />
-<img src="https://img.shields.io/badge/Jamovi-7209B7?style=for-the-badge" />
-<img src="https://img.shields.io/badge/JASP-3A0CA3?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white&color=4361EE" />
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=white&color=4CC9F0" />
-<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white&color=F72585" />
-<img src="https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white&color=7209B7" />
-<img src="https://img.shields.io/badge/SAP%20ERP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white&color=3A0CA3" />
-<img src="https://img.shields.io/badge/SharePoint-0078D4?style=for-the-badge&logo=microsoftsharepoint&logoColor=white&color=4361EE" />
-<img src="https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white&color=4CC9F0" />
-<img src="https://img.shields.io/badge/Microsoft%20Office-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white&color=F72585" />
-<img src="https://img.shields.io/badge/Google%20Workspace-4285F4?style=for-the-badge&logo=googlesheets&logoColor=white&color=7209B7" />
-
-</div>
-
----
-
-## People Analytics & HR Technology
-
-| Domain | Proficiency | Details |
+| Project | What it does | Stack |
 |---|---|---|
-| Statistical Analysis | Applied | Regression, mediation analysis, t-tests via R, Jamovi, JASP across two research projects |
-| HR Analytics | Applied | Simple linear regression in Excel on real workforce data (mentorship access vs. promotion likelihood, n=91) |
-| HR Data Reconciliation | Applied | Python and SQL checks that compare HRIS, payroll, and benefit carrier records and flag mismatches (synthetic data) |
-| Data Visualization | Learning, hands-on | Power BI and Tableau, completed LinkedIn Learning coursework, building toward portfolio projects |
-| Recruitment Technology | Exposure | Salesforce Essential Training + AI Fundamentals, SAP ERP Essential Training, exploring ATS tools and LinkedIn Recruiter |
-| AI in HR | Applied coursework | Generative AI, Recruiting, and Talent Acquisition (LinkedIn Learning, PMI-credited) |
-
----
-
-## Featured Projects
-
-<details open>
-<summary><strong>HR Data Integrity Pipeline</strong></summary>
-<br>
-
-A Python and SQL tool that reconciles HRIS records against payroll and benefit carrier premium statements and reports every mismatch. Independent project on synthetic data. No real employee information is used.
-
-| | |
-|---|---|
-| **Stack** | Python, SQL (SQLite), pytest, openpyxl |
-| **Scope** | 36 synthetic employees, 11 checks across HRIS, payroll, and carrier statements |
-| **Method** | One SQL query per check: terminated but still paid, status, salary, and plan mismatches, missing records, premium rate variances |
-| **Outcome** | 12 planted exceptions across 8 employees caught, proven by 17 automated tests |
-| **Repository** | [siyavashist/hr-data-integrity-pipeline](https://github.com/siyavashist/hr-data-integrity-pipeline) |
-
-</details>
-
-<details>
-<summary><strong>GitHub Profile Automation System</strong></summary>
-<br>
-
-A fully self-built, automated profile README: a self-typing ASCII portrait, a neofetch-style terminal info card, and a live contribution heatmap, all generated from scratch in Python and refreshed daily by GitHub Actions with zero manual upkeep.
-
-| | |
-|---|---|
-| **Stack** | Python, OpenCV, GitHub Actions, hand-written SVG generation with SMIL/CSS animation |
-| **Scope** | Background segmentation, ASCII rendering with aspect-correction, theme-adaptive SVG (light/dark mode via `prefers-color-scheme`), scheduled data refresh |
-| **Method** | GrabCut-based image segmentation, custom character-density mapping, GitHub's public contribution HTML parsed with BeautifulSoup (no API token required) |
-| **Outcome** | Live, self-updating profile page, zero third-party stats services |
-| **Repository** | [siyavashist/siyavashist](https://github.com/siyavashist/siyavashist) |
-
-</details>
-
-<details>
-<summary><strong>GenAI Consulting Job Simulation | BCG on Forage</strong></summary>
-<br>
-
-Built a rule-based financial chatbot in Python, using pandas to integrate and interpret data from 10-K and 10-Q reports and deliver user-friendly financial insights and analysis.
-
-| | |
-|---|---|
-| **Stack** | Python, pandas |
-| **Outcome** | [Completion certificate](https://www.theforage.com/completion-certificates/SKZxezskWgmFjRvj9/gabev3vXhuACr48eb_SKZxezskWgmFjRvj9_6aa78ac51206dac639ad8b08_1790636380437_completion_certificate.pdf) |
-
-</details>
-
-<details>
-<summary><strong>Cross-Campus Capstone (C4) | Project Manager & Stakeholder Coordinator</strong></summary>
-<br>
-
-Led a 5-person interdisciplinary team (psychology and engineering) designing a mobile, trauma-informed recovery model for homeless youth aged 16 to 24 in the GTA, in partnership with Horizons for Youth and Youth Without Shelter.
-
-| | |
-|---|---|
-| **Stack** | Gantt charts, Miro, structured problem-analysis (5 Whys, fishbone diagramming, SMART goals) |
-| **Scope** | Root-caused barriers to youth substance use, aligned success targets to UN SDGs 3, 10, and 11 |
-| **Method** | Weekly sprints, async check-ins, cross-functional coordination through team attrition |
-| **Outcome** | Final Capstone showcase presented to 35 to 50 external stakeholders |
-
-
-</details>
-
-<details>
-<summary><strong>Rags to Riches | Replication Study, PSYC 3010</strong></summary>
-<br>
-
-Co-led a 7-person between-subjects replication study examining how wealth trajectory shapes empathy toward a struggling coworker.
-
-| | |
-|---|---|
-| **Stack** | R, JASP, Canva |
-| **Scope** | n = 208, mediation analysis and t-tests |
-| **Method** | Between-subjects experimental design, full APA-7 write-up |
-| **Outcome** | Selected as the top submission in a blind, course-wide review |
-
-
-</details>
-
-<details>
-<summary><strong>Gender Gaps in Technical Leadership | HR Analytics Case Study</strong></summary>
-<br>
-
-Examined mentorship access as a predictor of promotion likelihood for women in technical roles.
-
-| | |
-|---|---|
-| **Stack** | Excel, simple linear regression |
-| **Scope** | n = 91 |
-| **Method** | Regression modeling on workforce data |
-| **Outcome** | R² = 0.42, p < .001, translated into evidence-based recommendations for closing leadership advancement gaps |
-
-
-</details>
-
----
+| [**HR Data Integrity Pipeline**](https://github.com/siyavashist/hr-data-integrity-pipeline) | Reconciles HRIS, payroll, and benefit carrier data, and catches 12 planted exceptions, proven by 17 tests. Synthetic data. | Python, SQL |
+| [**GitHub Profile Automation**](https://github.com/siyavashist/siyavashist) | This page: an ASCII portrait, terminal card, and contribution heatmap, refreshed daily by GitHub Actions. | Python, OpenCV, Actions |
+| [**BCG GenAI Job Simulation**](https://www.theforage.com/completion-certificates/SKZxezskWgmFjRvj9/gabev3vXhuACr48eb_SKZxezskWgmFjRvj9_6aa78ac51206dac639ad8b08_1790636380437_completion_certificate.pdf) | Rule-based financial chatbot built on 10-K and 10-Q data. | Python, pandas |
+| **Gender Gaps in Technical Leadership** | Mentorship access as a predictor of promotion for women in technical roles (n = 91, R² = 0.42, p < .001). | Excel, regression |
+| **Rags to Riches Replication Study** | 7-person study of wealth trajectory and empathy (n = 208). Top submission in a blind course-wide review. | R, JASP |
 
 ## Experience
 
-**Administrative & Event Coordinator (Ad Hoc)** · Academia of Clinical Excellence (ACE)
-*2026*
-- Administered course communications and customer records, sending course emails, issuing discounts and coupons, compiling Zoho CRM and website reports, and organizing the LMS.
-- Served as first point of contact at events, coordinating attendee registration and attendance tracking.
-- Maintained materials inventory, room setup, and catering arrangements, and liaised with sponsors.
-
-`Zoho CRM` `Event Coordination` `Records Management`
-
-<br>
-
-**Administrative Assistant (Remote)** · Quadra Infratel Synergies Pvt. Ltd.
-*2025 to 2026*
-- Provided remote HR support over 12 months, progressing from part-time to full-time.
-- Coordinated interview scheduling, virtual meetings, and appointments with accurate records and consistent adherence to deadlines.
-- Processed confidential employment files, onboarding materials, and personnel updates across employee lifecycle events.
-
-`Onboarding` `Interview Scheduling` `Confidential Records`
-
-<br>
-
-**Project Manager & Stakeholder Coordinator** · York University Cross-Campus Capstone
-*2025*
-- Led a 5-person interdisciplinary team building a mobile, trauma-informed recovery model for homeless youth, in partnership with two community organizations.
-- Tracked deadlines and co-led communication with the project shepherd and community partners
-- Applied structured problem-analysis methods to root-cause complex social barriers
-- Led document formatting and presentation design for the final showcase
-
-`Project Management` `Stakeholder Communication` `Cross-Functional Collaboration`
-
-<br>
-
-**Customer Service Associate** · RONA+
-*2023 to 2024*
-- Managed 75 to 100 customer interactions per shift in a high-volume retail environment.
-- Independently de-escalated complaints without manager involvement
-- Processed high volumes of cash and digital transactions with consistent accuracy
-- Adapted communication approach per interaction to resolve inquiries efficiently
-
-`Conflict Resolution` `Attention to Detail` `Customer Communication`
-
----
-
-## Achievements
-
-<div align="center">
-
-| Recognition | Details |
-|---|---|
-| Cum Laude | BA Honours, Psychology, York University |
-| Dean's Honour Roll | York University |
-| Top Submission, Blind Course Review | Rags to Riches replication study, PSYC 3010 |
-| External Showcase Presenter | C4 Capstone, 35 to 50 stakeholders including community partner organizations |
-
-</div>
-
----
+| Role | Highlight | Year |
+|---|---|---|
+| **Administrative & Event Coordinator (Ad Hoc)**, Academia of Clinical Excellence | Zoho CRM and website reports, event registration, first point of contact | 2026 |
+| **Administrative Assistant (Remote)**, Quadra Infratel Synergies | 12 months of HR support, part-time to full-time | 2025 to 2026 |
+| **Project Manager & Stakeholder Coordinator**, York University Capstone | Led a 5-person team, presented to 35 to 50 stakeholders | 2025 |
+| **Customer Service Associate**, RONA+ | 75 to 100 customer interactions per shift | 2023 to 2024 |
 
 ## Certifications
 
-**York University**
+<details>
+<summary>View all 11</summary>
+<br>
 
-[![Certificate in Psychological Methods and Data Analysis](https://img.shields.io/badge/Psychological%20Methods%20%26%20Data%20Analysis-3A0CA3?style=for-the-badge)](https://learner.mycreds.ca/sharelink/045b8569-b1ff-4d1c-8228-a2b1d1d6ba8b/f8b3ae60-5847-4e83-9156-0f5fa3076e76)
+- [Psychological Methods and Data Analysis (York University)](https://learner.mycreds.ca/sharelink/045b8569-b1ff-4d1c-8228-a2b1d1d6ba8b/f8b3ae60-5847-4e83-9156-0f5fa3076e76)
+- [Generative AI, Recruiting and Talent Acquisition](https://www.linkedin.com/learning/certificates/e791ec9410630d16c6ac302c9831886e1b96ddfa18a992a13cec75614c6ea1da?trk=share_certificate)
+- [Data-Driven HR: AI-Powered People Analytics](https://www.linkedin.com/learning/certificates/2e3db87e92badd97a45fcc54835cced0e930ceb1d89c0a8e0b672914e0490176?trk=share_certificate)
+- [Human Resources: Compensation and Benefits](https://www.linkedin.com/learning/certificates/b4642a6f8c9c8e6a07122da4edc9b04d286d8320825f0398d18ddf173bc14148?trk=share_certificate)
+- [Power BI for Data Analysts](https://www.linkedin.com/learning/certificates/7a977f3cd167ff54aeedc10c66dcab50b4b4dc97625df1cc69018b31fdfe66c7?trk=share_certificate)
+- [Tableau Essential Training](https://www.linkedin.com/learning/certificates/f2b3892ba1018703490114c7d59338c6bea1e6598d42ef170dc5ca94aba564b1?trk=share_certificate)
+- [Salesforce AI Fundamentals](https://www.linkedin.com/learning/certificates/ce969d6e3ff1047ee1efdaac4126daa58e252505b1b01fd203dcbe6abac65072?trk=share_certificate)
+- [Salesforce Essential Training](https://www.linkedin.com/learning/certificates/14be3aba7a40eadf655a9f4e98dd11815f0290a48d59e3450d46518b484f8c8c?trk=share_certificate)
+- [SAP ERP Essential Training](https://www.linkedin.com/learning/certificates/e85d43676e92192c90147e3f6161180f647d0cfcca7649edde0965137a4e97bc?trk=share_certificate)
+- [SharePoint 2016 Essential Training](https://www.linkedin.com/learning/certificates/1e59f9c9a3b9dcb3bd896b625d820359314602ad3c8cbbf6e0873ae4dcd4cfc4?trk=share_certificate)
+- [Introduction to Artificial Intelligence](https://www.linkedin.com/learning/certificates/c9683c81f9b2367dc34cc34326050a83986aa89defe9898859784770c8970387?trk=share_certificate)
 
-**LinkedIn Learning**
+</details>
 
-[![Generative AI Recruiting and Talent Acquisition](https://img.shields.io/badge/Generative%20AI%2C%20Recruiting%20%26%20Talent%20Acquisition-F72585?style=for-the-badge)](https://www.linkedin.com/learning/certificates/e791ec9410630d16c6ac302c9831886e1b96ddfa18a992a13cec75614c6ea1da?trk=share_certificate)
-[![Data-Driven HR](https://img.shields.io/badge/Data--Driven%20HR%3A%20AI--Powered%20People%20Analytics-7209B7?style=for-the-badge)](https://www.linkedin.com/learning/certificates/2e3db87e92badd97a45fcc54835cced0e930ceb1d89c0a8e0b672914e0490176?trk=share_certificate)
-[![HR Compensation and Benefits](https://img.shields.io/badge/Human%20Resources%3A%20Compensation%20%26%20Benefits-3A0CA3?style=for-the-badge)](https://www.linkedin.com/learning/certificates/b4642a6f8c9c8e6a07122da4edc9b04d286d8320825f0398d18ddf173bc14148?trk=share_certificate)
-[![Power BI](https://img.shields.io/badge/Power%20BI%20for%20Data%20Analysts-4361EE?style=for-the-badge)](https://www.linkedin.com/learning/certificates/7a977f3cd167ff54aeedc10c66dcab50b4b4dc97625df1cc69018b31fdfe66c7?trk=share_certificate)
-[![Tableau](https://img.shields.io/badge/Tableau%20Essential%20Training-4CC9F0?style=for-the-badge)](https://www.linkedin.com/learning/certificates/f2b3892ba1018703490114c7d59338c6bea1e6598d42ef170dc5ca94aba564b1?trk=share_certificate)
-[![Salesforce AI Fundamentals](https://img.shields.io/badge/Salesforce%20AI%20Fundamentals-F72585?style=for-the-badge)](https://www.linkedin.com/learning/certificates/ce969d6e3ff1047ee1efdaac4126daa58e252505b1b01fd203dcbe6abac65072?trk=share_certificate)
-[![Salesforce Essential Training](https://img.shields.io/badge/Salesforce%20Essential%20Training-7209B7?style=for-the-badge)](https://www.linkedin.com/learning/certificates/14be3aba7a40eadf655a9f4e98dd11815f0290a48d59e3450d46518b484f8c8c?trk=share_certificate)
-[![SAP ERP](https://img.shields.io/badge/SAP%20ERP%20Essential%20Training-3A0CA3?style=for-the-badge)](https://www.linkedin.com/learning/certificates/e85d43676e92192c90147e3f6161180f647d0cfcca7649edde0965137a4e97bc?trk=share_certificate)
-[![SharePoint](https://img.shields.io/badge/SharePoint%202016%20Essential%20Training-4361EE?style=for-the-badge)](https://www.linkedin.com/learning/certificates/1e59f9c9a3b9dcb3bd896b625d820359314602ad3c8cbbf6e0873ae4dcd4cfc4?trk=share_certificate)
-[![Intro to AI](https://img.shields.io/badge/Introduction%20to%20Artificial%20Intelligence-4CC9F0?style=for-the-badge)](https://www.linkedin.com/learning/certificates/c9683c81f9b2367dc34cc34326050a83986aa89defe9898859784770c8970387?trk=share_certificate)
-
----
-
-## GitHub Analytics
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=siyavashist&hide_border=true&background=0D1117&ring=4361EE&fire=4CC9F0&currStreakLabel=4CC9F0&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" width="48%" />
-
-</div>
-
----
-
-## Contribution Activity
+## Activity
 
 <div align="center">
-
-### `siyavashist ~ $ ./contributions.sh`
 
 <img src="./contrib-heatmap.svg" width="820" />
 
-</div>
+<br>
 
----
-
-## Connect
-
-<div align="center">
-
-<a href="mailto:siyavashist67@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-F72585?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/siyavashist">
-  <img src="https://img.shields.io/badge/LinkedIn-7209B7?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://github.com/siyavashist">
-  <img src="https://img.shields.io/badge/GitHub-3A0CA3?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-*Impact sprouts from truth.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F72585,25:7209B7,50:3A0CA3,75:4361EE,100:4CC9F0&height=100&section=footer" width="100%" />
+<sub><i>Impact sprouts from truth.</i></sub>
 
 </div>
