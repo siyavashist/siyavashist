@@ -1,6 +1,6 @@
 <div align="center">
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=4CC9F0&center=true&vCenter=true&width=650&lines=Aspiring+HR+Coordinator+%7C+Talent+Acquisition;Psychology+Honours+Graduate%2C+York+University;People+Analytics+%2B+HR+Technology" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=4CC9F0&center=true&vCenter=true&width=650&lines=HR+Coordinator+%7C+Talent+Acquisition;Psychology+Honours+Graduate%2C+York+University;People+Analytics+%2B+HR+Technology" alt="Typing SVG" />
 </a>
 <br>
 <a href="https://learner.mycreds.ca/sharelink/b6d437d9-bb49-4585-ab31-8e6ecf4e1d77/836d9f42-fc93-4349-acd0-2e9bfc6dd691">
@@ -41,9 +41,9 @@
 
 I'm a recent Honours BA Psychology graduate from York University (Cum Laude, Dean's Honour Roll) moving into HR and Talent Acquisition, with a specific pull toward the data side of the function: people analytics, HR technology, and evidence-based hiring decisions rather than gut calls.
 
-Four years of research methods training (regression, mediation analysis, experimental design) turned out to translate directly into HR analytics. Psychometrics connects to assessment design. Social and cognitive psychology inform bias-aware interviewing. I'm comfortable in R, Jamovi, and JASP from that training, and I've spent recent months getting hands-on with the tools an HR or People Analytics team actually runs on: Power BI, Tableau, Salesforce, and SAP ERP.
+Four years of research methods training (regression, mediation analysis, experimental design) turned out to translate directly into HR analytics. Psychometrics connects to assessment design. Social and cognitive psychology inform bias-aware interviewing. I'm comfortable in R, Jamovi, and JASP from that training, and I've spent recent months getting hands-on with the tools an HR or People Analytics team actually runs on: Power BI, Tableau, Salesforce, and SAP ERP. Most recently I built a Python and SQL tool that reconciles HRIS, payroll, and benefit carrier data (see Featured Projects).
 
-**Open to:** HR Coordinator, Talent Acquisition Coordinator, People Operations Coordinator, and HR Analyst roles across the Greater Toronto Area.
+**Open to:** HR Coordinator, HR Representative, Talent Acquisition Coordinator, People Operations Coordinator, and HR Analyst roles across the Greater Toronto Area.
 
 ---
 
@@ -51,6 +51,8 @@ Four years of research methods training (regression, mediation analysis, experim
 
 <div align="center">
 
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white&color=4361EE" />
+<img src="https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white&color=3A0CA3" />
 <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white&color=F72585" />
 <img src="https://img.shields.io/badge/Jamovi-7209B7?style=for-the-badge" />
 <img src="https://img.shields.io/badge/JASP-3A0CA3?style=for-the-badge" />
@@ -72,8 +74,9 @@ Four years of research methods training (regression, mediation analysis, experim
 
 | Domain | Proficiency | Details |
 |---|---|---|
-| Statistical Analysis | Applied | Regression, mediation analysis, t-tests via R, Jamovi, JASP across two published research projects |
+| Statistical Analysis | Applied | Regression, mediation analysis, t-tests via R, Jamovi, JASP across two research projects |
 | HR Analytics | Applied | Simple linear regression in Excel on real workforce data (mentorship access vs. promotion likelihood, n=91) |
+| HR Data Reconciliation | Applied | Python and SQL checks that compare HRIS, payroll, and benefit carrier records and flag mismatches (synthetic data) |
 | Data Visualization | Learning, hands-on | Power BI and Tableau, completed LinkedIn Learning coursework, building toward portfolio projects |
 | Recruitment Technology | Exposure | Salesforce Essential Training + AI Fundamentals, SAP ERP Essential Training, exploring ATS tools and LinkedIn Recruiter |
 | AI in HR | Applied coursework | Generative AI, Recruiting, and Talent Acquisition (LinkedIn Learning, PMI-credited) |
@@ -81,6 +84,22 @@ Four years of research methods training (regression, mediation analysis, experim
 ---
 
 ## Featured Projects
+
+<details open>
+<summary><strong>HR Data Integrity Pipeline</strong></summary>
+<br>
+
+A Python and SQL tool that reconciles HRIS records against payroll and benefit carrier premium statements and reports every mismatch. Independent project on synthetic data. No real employee information is used.
+
+| | |
+|---|---|
+| **Stack** | Python, SQL (SQLite), pytest, openpyxl |
+| **Scope** | 36 synthetic employees, 11 checks across HRIS, payroll, and carrier statements |
+| **Method** | One SQL query per check: terminated but still paid, status, salary, and plan mismatches, missing records, premium rate variances |
+| **Outcome** | 12 planted exceptions across 8 employees caught, proven by 17 automated tests |
+| **Repository** | [siyavashist/hr-data-integrity-pipeline](https://github.com/siyavashist/hr-data-integrity-pipeline) |
+
+</details>
 
 <details>
 <summary><strong>GitHub Profile Automation System</strong></summary>
@@ -99,7 +118,20 @@ A fully self-built, automated profile README: a self-typing ASCII portrait, a ne
 </details>
 
 <details>
-<summary><strong>Cross-Campus Capstone (C4) — Project Manager & Design Lead</strong></summary>
+<summary><strong>GenAI Consulting Job Simulation | BCG on Forage</strong></summary>
+<br>
+
+Built a rule-based financial chatbot in Python, using pandas to integrate and interpret data from 10-K and 10-Q reports and deliver user-friendly financial insights and analysis.
+
+| | |
+|---|---|
+| **Stack** | Python, pandas |
+| **Outcome** | [Completion certificate](https://www.theforage.com/completion-certificates/SKZxezskWgmFjRvj9/gabev3vXhuACr48eb_SKZxezskWgmFjRvj9_6aa78ac51206dac639ad8b08_1790636380437_completion_certificate.pdf) |
+
+</details>
+
+<details>
+<summary><strong>Cross-Campus Capstone (C4) | Project Manager & Stakeholder Coordinator</strong></summary>
 <br>
 
 Led a 5-person interdisciplinary team (psychology and engineering) designing a mobile, trauma-informed recovery model for homeless youth aged 16 to 24 in the GTA, in partnership with Horizons for Youth and Youth Without Shelter.
@@ -115,7 +147,7 @@ Led a 5-person interdisciplinary team (psychology and engineering) designing a m
 </details>
 
 <details>
-<summary><strong>Rags to Riches — Replication Study, PSYC 3010</strong></summary>
+<summary><strong>Rags to Riches | Replication Study, PSYC 3010</strong></summary>
 <br>
 
 Co-led a 7-person between-subjects replication study examining how wealth trajectory shapes empathy toward a struggling coworker.
@@ -131,7 +163,7 @@ Co-led a 7-person between-subjects replication study examining how wealth trajec
 </details>
 
 <details>
-<summary><strong>Gender Gaps in Technical Leadership — HR Analytics Case Study</strong></summary>
+<summary><strong>Gender Gaps in Technical Leadership | HR Analytics Case Study</strong></summary>
 <br>
 
 Examined mentorship access as a predictor of promotion likelihood for women in technical roles.
@@ -150,7 +182,27 @@ Examined mentorship access as a predictor of promotion likelihood for women in t
 
 ## Experience
 
-**Project Manager & Design Lead** · York University Cross-Campus Capstone
+**Administrative & Event Coordinator (Ad Hoc)** · Academia of Clinical Excellence (ACE)
+*2026*
+- Administered course communications and customer records, sending course emails, issuing discounts and coupons, compiling Zoho CRM and website reports, and organizing the LMS.
+- Served as first point of contact at events, coordinating attendee registration and attendance tracking.
+- Maintained materials inventory, room setup, and catering arrangements, and liaised with sponsors.
+
+`Zoho CRM` `Event Coordination` `Records Management`
+
+<br>
+
+**Administrative Assistant (Remote)** · Quadra Infratel Synergies Pvt. Ltd.
+*2025 to 2026*
+- Provided remote HR support over 12 months, progressing from part-time to full-time.
+- Coordinated interview scheduling, virtual meetings, and appointments with accurate records and consistent adherence to deadlines.
+- Processed confidential employment files, onboarding materials, and personnel updates across employee lifecycle events.
+
+`Onboarding` `Interview Scheduling` `Confidential Records`
+
+<br>
+
+**Project Manager & Stakeholder Coordinator** · York University Cross-Campus Capstone
 *2025*
 - Led a 5-person interdisciplinary team building a mobile, trauma-informed recovery model for homeless youth, in partnership with two community organizations.
 - Tracked deadlines and co-led communication with the project shepherd and community partners
@@ -161,7 +213,7 @@ Examined mentorship access as a predictor of promotion likelihood for women in t
 
 <br>
 
-**Cashier** · RONA+
+**Customer Service Associate** · RONA+
 *2023 to 2024*
 - Managed 75 to 100 customer interactions per shift in a high-volume retail environment.
 - Independently de-escalated complaints without manager involvement
@@ -169,16 +221,6 @@ Examined mentorship access as a predictor of promotion likelihood for women in t
 - Adapted communication approach per interaction to resolve inquiries efficiently
 
 `Conflict Resolution` `Attention to Detail` `Customer Communication`
-
-<br>
-
-**Operations & Administrative Intern** · Zion Telecom Industries
-*2022*
-- Administered confidential personnel documentation across departments.
-- Managed file organization, report generation, and records maintenance
-- Acted as information liaison across departments with no formal coordination structure
-
-`Confidential Information Handling` `Cross-Departmental Coordination`
 
 ---
 
