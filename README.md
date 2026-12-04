@@ -9,7 +9,7 @@
 <a href="mailto:siyavashist67@gmail.com"><img src="https://img.shields.io/badge/Email-161B22?style=flat-square&logo=gmail&logoColor=58A6FF" /></a>
 <a href="https://www.linkedin.com/in/siyavashist"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logo=linkedin&logoColor=58A6FF" /></a>
 
-<br><br>
+<br>
 
 <a href="#skills">Skills</a> &nbsp;·&nbsp; <a href="#projects">Projects</a> &nbsp;·&nbsp; <a href="#experience">Experience</a> &nbsp;·&nbsp; <a href="#certifications">Certifications</a> &nbsp;·&nbsp; <a href="#activity">Activity</a>
 
@@ -34,7 +34,7 @@ Psychology Honours graduate from York University (Cum Laude, Dean's Honour Roll)
 
 ## Skills
 
-| | |
+| Area | Tools |
 |---|---|
 | **HR operations** | Onboarding, employment documentation, employee records, HR reporting |
 | **Systems** | Workday HCM (foundational), SAP ERP, Salesforce, Zoho CRM, SharePoint |
