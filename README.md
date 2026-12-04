@@ -7,7 +7,7 @@
 
 <br>
 
-<img src="./hero.webp" width="340" alt="Animated illustration of Siya at her desk with a coffee, headphones and a laptop" />
+<img src="./hero.webp" width="3700" alt="Animated illustration of Siya at her desk with a coffee, headphones and a laptop" />
 <img src="./info-card.svg" width="428" alt="Terminal card: role, focus, stack, highlights and location" />
 
 <br>
