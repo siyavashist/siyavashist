@@ -11,7 +11,7 @@
 <br>
 
 <img src="./hero.webp" width="450" alt="Animated illustration of Siya at her desk with a coffee, headphones and a laptop" />
-<img src="./info-card.svg" width="500" alt="Terminal card: role, focus, stack, highlights and location" />
+<img src="./info-card.svg" width="450" alt="Terminal card: role, focus, stack, highlights and location" />
 
 <br>
 
