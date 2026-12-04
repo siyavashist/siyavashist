@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./hero.webp" width="760" alt="Animated illustration of Siya at her desk with a coffee, headphones and a laptop" />
+<img src="./hero.webp" width="540" alt="Animated illustration of Siya at her desk with a coffee, headphones and a laptop" />
 
 <br>
 
@@ -79,17 +79,17 @@ Psychology Honours graduate from York University (Cum Laude, Dean's Honour Roll)
 
 ## Experience
 
-**Administrative & Event Coordinator (Ad Hoc)**, Academia of Clinical Excellence · `2026`  
-Zoho CRM and website reports, event registration, first point of contact
+<div align="center">
 
-**Administrative Assistant (Remote)**, Quadra Infratel Synergies · `2025 to 2026`  
-12 months of HR support, part-time to full-time
+<img src="./cards/exp-1.svg" width="810" alt="Administrative & Event Coordinator (Ad Hoc), Academia of Clinical Excellence, 2026" />
 
-**Project Manager & Stakeholder Coordinator**, York University Capstone · `2025`  
-Led a 5-person team, presented to 35 to 50 stakeholders
+<img src="./cards/exp-2.svg" width="810" alt="Administrative Assistant (Remote), Quadra Infratel Synergies, 2025 to 2026" />
 
-**Customer Service Associate**, RONA+ · `2023 to 2024`  
-75 to 100 customer interactions per shift
+<img src="./cards/exp-3.svg" width="810" alt="Project Manager & Stakeholder Coordinator, York University Capstone, 2025" />
+
+<img src="./cards/exp-4.svg" width="810" alt="Customer Service Associate, RONA+, 2023 to 2024" />
+
+</div>
 
 ## Skills
 
