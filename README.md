@@ -12,6 +12,10 @@
 
 <br>
 
+<img src="./typing-banner.svg" width="640" alt="HR Coordinator, Talent Acquisition. Psychology Honours, York University. People Analytics and HR Systems." />
+
+<br>
+
 <a href="#certifications"><img src="./cards/nav-certifications.svg" alt="Certifications" /></a> <a href="#projects"><img src="./cards/nav-projects.svg" alt="Projects" /></a> <a href="#experience"><img src="./cards/nav-experience.svg" alt="Experience" /></a> <a href="#skills"><img src="./cards/nav-skills.svg" alt="Skills" /></a> <a href="#activity"><img src="./cards/nav-activity.svg" alt="Activity" /></a>
 
 </div>
