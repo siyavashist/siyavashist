@@ -62,23 +62,15 @@ Psychology Honours graduate from York University (Cum Laude, Dean's Honour Roll)
 
 ## Certifications
 
-<details>
-<summary>View all 11</summary>
-<br>
+| Area | Credentials |
+| :--- | :--- |
+| **Job simulations** | [EY Technology Risk](https://www.theforage.com/completion-certificates/Z3pPDqCPapFTSGBgi/25RAqjzJnD3b8YPZv_Z3pPDqCPapFTSGBgi_6aa78ac51206dac639ad8b08_1790969209295_completion_certificate.pdf) · [BCG GenAI](https://www.theforage.com/completion-certificates/SKZxezskWgmFjRvj9/gabev3vXhuACr48eb_SKZxezskWgmFjRvj9_6aa78ac51206dac639ad8b08_1790636380437_completion_certificate.pdf) |
+| **HR and people analytics** | [Data-Driven HR: AI-Powered People Analytics](https://www.linkedin.com/learning/certificates/2e3db87e92badd97a45fcc54835cced0e930ceb1d89c0a8e0b672914e0490176?trk=share_certificate) · [Generative AI, Recruiting and Talent Acquisition](https://www.linkedin.com/learning/certificates/e791ec9410630d16c6ac302c9831886e1b96ddfa18a992a13cec75614c6ea1da?trk=share_certificate) · [HR Compensation and Benefits](https://www.linkedin.com/learning/certificates/b4642a6f8c9c8e6a07122da4edc9b04d286d8320825f0398d18ddf173bc14148?trk=share_certificate) |
+| **Data and AI** | [Power BI](https://www.linkedin.com/learning/certificates/7a977f3cd167ff54aeedc10c66dcab50b4b4dc97625df1cc69018b31fdfe66c7?trk=share_certificate) · [Tableau](https://www.linkedin.com/learning/certificates/f2b3892ba1018703490114c7d59338c6bea1e6598d42ef170dc5ca94aba564b1?trk=share_certificate) · [Introduction to AI](https://www.linkedin.com/learning/certificates/c9683c81f9b2367dc34cc34326050a83986aa89defe9898859784770c8970387?trk=share_certificate) · [Salesforce AI Fundamentals](https://www.linkedin.com/learning/certificates/ce969d6e3ff1047ee1efdaac4126daa58e252505b1b01fd203dcbe6abac65072?trk=share_certificate) · [EY-Microsoft AI Skills Passport](https://gsp.ey.com/shared-certificate/b4a05cb516aa43468dff563e7d6079d8) |
+| **Systems** | [Salesforce](https://www.linkedin.com/learning/certificates/14be3aba7a40eadf655a9f4e98dd11815f0290a48d59e3450d46518b484f8c8c?trk=share_certificate) · [SAP ERP](https://www.linkedin.com/learning/certificates/e85d43676e92192c90147e3f6161180f647d0cfcca7649edde0965137a4e97bc?trk=share_certificate) · [SharePoint](https://www.linkedin.com/learning/certificates/1e59f9c9a3b9dcb3bd896b625d820359314602ad3c8cbbf6e0873ae4dcd4cfc4?trk=share_certificate) |
+| **Academic** | [York: Psychological Methods and Data Analysis](https://learner.mycreds.ca/sharelink/045b8569-b1ff-4d1c-8228-a2b1d1d6ba8b/f8b3ae60-5847-4e83-9156-0f5fa3076e76) |
 
-- [Psychological Methods and Data Analysis (York University)](https://learner.mycreds.ca/sharelink/045b8569-b1ff-4d1c-8228-a2b1d1d6ba8b/f8b3ae60-5847-4e83-9156-0f5fa3076e76)
-- [Generative AI, Recruiting and Talent Acquisition](https://www.linkedin.com/learning/certificates/e791ec9410630d16c6ac302c9831886e1b96ddfa18a992a13cec75614c6ea1da?trk=share_certificate)
-- [Data-Driven HR: AI-Powered People Analytics](https://www.linkedin.com/learning/certificates/2e3db87e92badd97a45fcc54835cced0e930ceb1d89c0a8e0b672914e0490176?trk=share_certificate)
-- [Human Resources: Compensation and Benefits](https://www.linkedin.com/learning/certificates/b4642a6f8c9c8e6a07122da4edc9b04d286d8320825f0398d18ddf173bc14148?trk=share_certificate)
-- [Power BI for Data Analysts](https://www.linkedin.com/learning/certificates/7a977f3cd167ff54aeedc10c66dcab50b4b4dc97625df1cc69018b31fdfe66c7?trk=share_certificate)
-- [Tableau Essential Training](https://www.linkedin.com/learning/certificates/f2b3892ba1018703490114c7d59338c6bea1e6598d42ef170dc5ca94aba564b1?trk=share_certificate)
-- [Salesforce AI Fundamentals](https://www.linkedin.com/learning/certificates/ce969d6e3ff1047ee1efdaac4126daa58e252505b1b01fd203dcbe6abac65072?trk=share_certificate)
-- [Salesforce Essential Training](https://www.linkedin.com/learning/certificates/14be3aba7a40eadf655a9f4e98dd11815f0290a48d59e3450d46518b484f8c8c?trk=share_certificate)
-- [SAP ERP Essential Training](https://www.linkedin.com/learning/certificates/e85d43676e92192c90147e3f6161180f647d0cfcca7649edde0965137a4e97bc?trk=share_certificate)
-- [SharePoint 2016 Essential Training](https://www.linkedin.com/learning/certificates/1e59f9c9a3b9dcb3bd896b625d820359314602ad3c8cbbf6e0873ae4dcd4cfc4?trk=share_certificate)
-- [Introduction to Artificial Intelligence](https://www.linkedin.com/learning/certificates/c9683c81f9b2367dc34cc34326050a83986aa89defe9898859784770c8970387?trk=share_certificate)
-
-</details>
+<sub>Issued by Forage, LinkedIn Learning, EY, and York University. Every title links to its credential.</sub>
 
 ## Activity
 
