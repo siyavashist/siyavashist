@@ -4,10 +4,6 @@
 
 <br>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1200&color=E3A66B&center=true&vCenter=true&width=600&lines=HR+Coordinator+%7C+Talent+Acquisition;Psychology+Honours%2C+York+University;People+Analytics+%2B+HR+Systems" alt="Typing SVG" /></a>
-
-<br>
-
 <a href="https://learner.mycreds.ca/sharelink/b6d437d9-bb49-4585-ab31-8e6ecf4e1d77/836d9f42-fc93-4349-acd0-2e9bfc6dd691"><img src="https://img.shields.io/badge/York%20University-Cum%20Laude-D9A066?style=flat-square&labelColor=0B1220" /></a>
 <img src="https://img.shields.io/badge/Toronto-ON%2C%20Canada-E8A0A0?style=flat-square&labelColor=0B1220" />
 <a href="mailto:siyavashist67@gmail.com"><img src="https://img.shields.io/badge/Email-0B1220?style=flat-square&logo=gmail&logoColor=E8A0A0" /></a>
