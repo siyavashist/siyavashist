@@ -61,31 +61,45 @@ Psychology Honours graduate from York University (Cum Laude, Dean's Honour Roll)
 
 ## Projects
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**HR Data Integrity Pipeline**](https://github.com/siyavashist/hr-data-integrity-pipeline) | Reconciles HRIS, payroll, and benefit carrier data, and catches 12 planted exceptions, proven by 17 tests. Synthetic data. | Python, SQL |
-| [**GitHub Profile Automation**](https://github.com/siyavashist/siyavashist) | This page: an animated hero, terminal card, and contribution heatmap, with the heatmap refreshed daily by GitHub Actions. | Python, SVG, Actions |
-| [**BCG GenAI Job Simulation**](https://www.theforage.com/completion-certificates/SKZxezskWgmFjRvj9/gabev3vXhuACr48eb_SKZxezskWgmFjRvj9_6aa78ac51206dac639ad8b08_1790636380437_completion_certificate.pdf) | Rule-based financial chatbot built on 10-K and 10-Q data. | Python, pandas |
-| **Gender Gaps in Technical Leadership** | Mentorship access as a predictor of promotion for women in technical roles (n = 91, R² = 0.42, p < .001). | Excel, regression |
-| **Rags to Riches Replication Study** | 7-person study of wealth trajectory and empathy (n = 208). Top submission in a blind course-wide review. | R, JASP |
+<div align="center">
+
+<a href="https://github.com/siyavashist/hr-data-integrity-pipeline"><img src="./cards/hr-pipeline.svg" width="400" alt="HR Data Integrity Pipeline" /></a>
+<a href="https://github.com/siyavashist/siyavashist"><img src="./cards/profile-automation.svg" width="400" alt="GitHub Profile Automation" /></a>
+
+<a href="https://www.theforage.com/completion-certificates/SKZxezskWgmFjRvj9/gabev3vXhuACr48eb_SKZxezskWgmFjRvj9_6aa78ac51206dac639ad8b08_1790636380437_completion_certificate.pdf"><img src="./cards/bcg-genai.svg" width="400" alt="BCG GenAI Job Simulation" /></a>
+<img src="./cards/gender-gaps.svg" width="400" alt="Gender Gaps in Technical Leadership" />
+
+<img src="./cards/rags-to-riches.svg" width="400" alt="Rags to Riches Replication Study" />
+
+</div>
 
 ## Experience
 
-| Role | Highlight | Year |
-|---|---|---|
-| **Administrative & Event Coordinator (Ad Hoc)**, Academia of Clinical Excellence | Zoho CRM and website reports, event registration, first point of contact | 2026 |
-| **Administrative Assistant (Remote)**, Quadra Infratel Synergies | 12 months of HR support, part-time to full-time | 2025 to 2026 |
-| **Project Manager & Stakeholder Coordinator**, York University Capstone | Led a 5-person team, presented to 35 to 50 stakeholders | 2025 |
-| **Customer Service Associate**, RONA+ | 75 to 100 customer interactions per shift | 2023 to 2024 |
+**Administrative & Event Coordinator (Ad Hoc)**, Academia of Clinical Excellence · `2026`  
+Zoho CRM and website reports, event registration, first point of contact
+
+**Administrative Assistant (Remote)**, Quadra Infratel Synergies · `2025 to 2026`  
+12 months of HR support, part-time to full-time
+
+**Project Manager & Stakeholder Coordinator**, York University Capstone · `2025`  
+Led a 5-person team, presented to 35 to 50 stakeholders
+
+**Customer Service Associate**, RONA+ · `2023 to 2024`  
+75 to 100 customer interactions per shift
 
 ## Skills
 
-| Area | Tools |
-|---|---|
-| **HR operations** | Onboarding, employment documentation, employee records, HR reporting |
-| **Systems** | Workday HCM (foundational), SAP ERP, Salesforce, Zoho CRM, SharePoint |
-| **Data** | Python, SQL, Excel, Power BI, Tableau |
-| **Research** | R, Jamovi, JASP, regression, mediation analysis |
+**HR operations**<br>
+<img src="https://img.shields.io/badge/Onboarding-D9857F?style=flat-square&labelColor=0B1220" alt="Onboarding"> <img src="https://img.shields.io/badge/Employment%20documentation-D9857F?style=flat-square&labelColor=0B1220" alt="Employment documentation"> <img src="https://img.shields.io/badge/Employee%20records-D9857F?style=flat-square&labelColor=0B1220" alt="Employee records"> <img src="https://img.shields.io/badge/HR%20reporting-D9857F?style=flat-square&labelColor=0B1220" alt="HR reporting">
+
+**Systems**<br>
+<img src="https://img.shields.io/badge/Workday%20HCM%20%28foundational%29-D9857F?style=flat-square&labelColor=0B1220" alt="Workday HCM (foundational)"> <img src="https://img.shields.io/badge/SAP%20ERP-D9857F?style=flat-square&labelColor=0B1220" alt="SAP ERP"> <img src="https://img.shields.io/badge/Salesforce-D9857F?style=flat-square&labelColor=0B1220" alt="Salesforce"> <img src="https://img.shields.io/badge/Zoho%20CRM-D9857F?style=flat-square&labelColor=0B1220" alt="Zoho CRM"> <img src="https://img.shields.io/badge/SharePoint-D9857F?style=flat-square&labelColor=0B1220" alt="SharePoint">
+
+**Data**<br>
+<img src="https://img.shields.io/badge/Python-D9857F?style=flat-square&labelColor=0B1220" alt="Python"> <img src="https://img.shields.io/badge/SQL-D9857F?style=flat-square&labelColor=0B1220" alt="SQL"> <img src="https://img.shields.io/badge/Excel-D9857F?style=flat-square&labelColor=0B1220" alt="Excel"> <img src="https://img.shields.io/badge/Power%20BI-D9857F?style=flat-square&labelColor=0B1220" alt="Power BI"> <img src="https://img.shields.io/badge/Tableau-D9857F?style=flat-square&labelColor=0B1220" alt="Tableau">
+
+**Research**<br>
+<img src="https://img.shields.io/badge/R-D9857F?style=flat-square&labelColor=0B1220" alt="R"> <img src="https://img.shields.io/badge/Jamovi-D9857F?style=flat-square&labelColor=0B1220" alt="Jamovi"> <img src="https://img.shields.io/badge/JASP-D9857F?style=flat-square&labelColor=0B1220" alt="JASP"> <img src="https://img.shields.io/badge/Regression-D9857F?style=flat-square&labelColor=0B1220" alt="Regression"> <img src="https://img.shields.io/badge/Mediation%20analysis-D9857F?style=flat-square&labelColor=0B1220" alt="Mediation analysis">
 
 ## Activity
 
