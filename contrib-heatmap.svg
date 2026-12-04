@@ -4,7 +4,7 @@
     .hm-empty { fill: #ebedf0; }
     .hm-text { fill: #57606a; }
     @media (prefers-color-scheme: dark) {
-      .hm-empty { fill: #161b22; }
+      .hm-empty { fill: #131C30; }
       .hm-text { fill: #8b949e; }
     }
   </style>
@@ -3139,7 +3139,7 @@
                calcMode="spline" keySplines="0.2 0 0.2 1" />
     </rect>
 
-    <rect x="588" y="66" width="11" height="11" rx="2" ry="2" fill="#0e4429"
+    <rect x="588" y="66" width="11" height="11" rx="2" ry="2" fill="#7A5230"
           opacity="0" transform="translate(-6,-6)">
       <title>1 contributions on 2026-09-09</title>
       <animate attributeName="opacity" from="0" to="1"
@@ -3194,7 +3194,7 @@
                calcMode="spline" keySplines="0.2 0 0.2 1" />
     </rect>
 
-    <rect x="602" y="38" width="11" height="11" rx="2" ry="2" fill="#39d353"
+    <rect x="602" y="38" width="11" height="11" rx="2" ry="2" fill="#EDB87C"
           opacity="0" transform="translate(-6,-6)">
       <title>42 contributions on 2026-09-14</title>
       <animate attributeName="opacity" from="0" to="1"
@@ -3205,7 +3205,7 @@
                calcMode="spline" keySplines="0.2 0 0.2 1" />
     </rect>
 
-    <rect x="602" y="52" width="11" height="11" rx="2" ry="2" fill="#0e4429"
+    <rect x="602" y="52" width="11" height="11" rx="2" ry="2" fill="#7A5230"
           opacity="0" transform="translate(-6,-6)">
       <title>1 contributions on 2026-09-15</title>
       <animate attributeName="opacity" from="0" to="1"
@@ -3216,7 +3216,7 @@
                calcMode="spline" keySplines="0.2 0 0.2 1" />
     </rect>
 
-    <rect x="602" y="66" width="11" height="11" rx="2" ry="2" fill="#0e4429"
+    <rect x="602" y="66" width="11" height="11" rx="2" ry="2" fill="#7A5230"
           opacity="0" transform="translate(-6,-6)">
       <title>1 contributions on 2026-09-16</title>
       <animate attributeName="opacity" from="0" to="1"
@@ -3227,7 +3227,7 @@
                calcMode="spline" keySplines="0.2 0 0.2 1" />
     </rect>
 
-    <rect x="602" y="80" width="11" height="11" rx="2" ry="2" fill="#0e4429"
+    <rect x="602" y="80" width="11" height="11" rx="2" ry="2" fill="#7A5230"
           opacity="0" transform="translate(-6,-6)">
       <title>1 contributions on 2026-09-17</title>
       <animate attributeName="opacity" from="0" to="1"
@@ -3238,7 +3238,7 @@
                calcMode="spline" keySplines="0.2 0 0.2 1" />
     </rect>
 
-    <rect x="602" y="94" width="11" height="11" rx="2" ry="2" fill="#0e4429"
+    <rect x="602" y="94" width="11" height="11" rx="2" ry="2" fill="#7A5230"
           opacity="0" transform="translate(-6,-6)">
       <title>1 contributions on 2026-09-18</title>
       <animate attributeName="opacity" from="0" to="1"
@@ -3249,7 +3249,7 @@
                calcMode="spline" keySplines="0.2 0 0.2 1" />
     </rect>
 
-    <rect x="602" y="108" width="11" height="11" rx="2" ry="2" fill="#0e4429"
+    <rect x="602" y="108" width="11" height="11" rx="2" ry="2" fill="#7A5230"
           opacity="0" transform="translate(-6,-6)">
       <title>1 contributions on 2026-09-19</title>
       <animate attributeName="opacity" from="0" to="1"
@@ -3260,7 +3260,7 @@
                calcMode="spline" keySplines="0.2 0 0.2 1" />
     </rect>
 
-    <rect x="616" y="24" width="11" height="11" rx="2" ry="2" fill="#0e4429"
+    <rect x="616" y="24" width="11" height="11" rx="2" ry="2" fill="#7A5230"
           opacity="0" transform="translate(-6,-6)">
       <title>1 contributions on 2026-09-20</title>
       <animate attributeName="opacity" from="0" to="1"
@@ -3271,7 +3271,7 @@
                calcMode="spline" keySplines="0.2 0 0.2 1" />
     </rect>
 
-    <rect x="616" y="38" width="11" height="11" rx="2" ry="2" fill="#0e4429"
+    <rect x="616" y="38" width="11" height="11" rx="2" ry="2" fill="#7A5230"
           opacity="0" transform="translate(-6,-6)">
       <title>1 contributions on 2026-09-21</title>
       <animate attributeName="opacity" from="0" to="1"
@@ -3282,7 +3282,7 @@
                calcMode="spline" keySplines="0.2 0 0.2 1" />
     </rect>
 
-    <rect x="616" y="52" width="11" height="11" rx="2" ry="2" fill="#0e4429"
+    <rect x="616" y="52" width="11" height="11" rx="2" ry="2" fill="#7A5230"
           opacity="0" transform="translate(-6,-6)">
       <title>1 contributions on 2026-09-22</title>
       <animate attributeName="opacity" from="0" to="1"
@@ -3293,7 +3293,7 @@
                calcMode="spline" keySplines="0.2 0 0.2 1" />
     </rect>
 
-    <rect x="616" y="66" width="11" height="11" rx="2" ry="2" fill="#0e4429"
+    <rect x="616" y="66" width="11" height="11" rx="2" ry="2" fill="#7A5230"
           opacity="0" transform="translate(-6,-6)">
       <title>1 contributions on 2026-09-23</title>
       <animate attributeName="opacity" from="0" to="1"
@@ -3304,7 +3304,7 @@
                calcMode="spline" keySplines="0.2 0 0.2 1" />
     </rect>
 
-    <rect x="616" y="80" width="11" height="11" rx="2" ry="2" fill="#0e4429"
+    <rect x="616" y="80" width="11" height="11" rx="2" ry="2" fill="#7A5230"
           opacity="0" transform="translate(-6,-6)">
       <title>1 contributions on 2026-09-24</title>
       <animate attributeName="opacity" from="0" to="1"
@@ -3315,7 +3315,7 @@
                calcMode="spline" keySplines="0.2 0 0.2 1" />
     </rect>
 
-    <rect x="616" y="94" width="11" height="11" rx="2" ry="2" fill="#0e4429"
+    <rect x="616" y="94" width="11" height="11" rx="2" ry="2" fill="#7A5230"
           opacity="0" transform="translate(-6,-6)">
       <title>1 contributions on 2026-09-25</title>
       <animate attributeName="opacity" from="0" to="1"
@@ -3326,7 +3326,7 @@
                calcMode="spline" keySplines="0.2 0 0.2 1" />
     </rect>
 
-    <rect x="616" y="108" width="11" height="11" rx="2" ry="2" fill="#0e4429"
+    <rect x="616" y="108" width="11" height="11" rx="2" ry="2" fill="#7A5230"
           opacity="0" transform="translate(-6,-6)">
       <title>1 contributions on 2026-09-26</title>
       <animate attributeName="opacity" from="0" to="1"
@@ -3337,7 +3337,7 @@
                calcMode="spline" keySplines="0.2 0 0.2 1" />
     </rect>
 
-    <rect x="630" y="24" width="11" height="11" rx="2" ry="2" fill="#0e4429"
+    <rect x="630" y="24" width="11" height="11" rx="2" ry="2" fill="#7A5230"
           opacity="0" transform="translate(-6,-6)">
       <title>1 contributions on 2026-09-27</title>
       <animate attributeName="opacity" from="0" to="1"
@@ -3348,7 +3348,7 @@
                calcMode="spline" keySplines="0.2 0 0.2 1" />
     </rect>
 
-    <rect x="630" y="38" width="11" height="11" rx="2" ry="2" fill="#006d32"
+    <rect x="630" y="38" width="11" height="11" rx="2" ry="2" fill="#A8743F"
           opacity="0" transform="translate(-6,-6)">
       <title>2 contributions on 2026-09-28</title>
       <animate attributeName="opacity" from="0" to="1"
@@ -3414,7 +3414,7 @@
                calcMode="spline" keySplines="0.2 0 0.2 1" />
     </rect>
 
-    <rect x="644" y="24" width="11" height="11" rx="2" ry="2" fill="#39d353"
+    <rect x="644" y="24" width="11" height="11" rx="2" ry="2" fill="#EDB87C"
           opacity="0" transform="translate(-6,-6)">
       <title>5 contributions on 2026-10-04</title>
       <animate attributeName="opacity" from="0" to="1"
@@ -4085,7 +4085,7 @@
                calcMode="spline" keySplines="0.2 0 0.2 1" />
     </rect>
 
-    <rect x="756" y="94" width="11" height="11" rx="2" ry="2" fill="#39d353"
+    <rect x="756" y="94" width="11" height="11" rx="2" ry="2" fill="#EDB87C"
           opacity="0" transform="translate(-6,-6)">
       <title>31 contributions on 2026-12-04</title>
       <animate attributeName="opacity" from="0" to="1"
@@ -4098,11 +4098,11 @@
 
   <text class="hm-text" x="612" y="148" font-family="'SF Mono',monospace" font-size="10">Less</text>
   <rect x="646" y="139" width="11" height="11" rx="2" ry="2" class="hm-empty" />
-<rect x="661" y="139" width="11" height="11" rx="2" ry="2" fill="#0e4429" />
-<rect x="676" y="139" width="11" height="11" rx="2" ry="2" fill="#006d32" />
-<rect x="691" y="139" width="11" height="11" rx="2" ry="2" fill="#26a641" />
-<rect x="706" y="139" width="11" height="11" rx="2" ry="2" fill="#39d353" />
-<rect x="721" y="139" width="11" height="11" rx="2" ry="2" fill="#69f0a0" />
+<rect x="661" y="139" width="11" height="11" rx="2" ry="2" fill="#7A5230" />
+<rect x="676" y="139" width="11" height="11" rx="2" ry="2" fill="#A8743F" />
+<rect x="691" y="139" width="11" height="11" rx="2" ry="2" fill="#D19A5E" />
+<rect x="706" y="139" width="11" height="11" rx="2" ry="2" fill="#EDB87C" />
+<rect x="721" y="139" width="11" height="11" rx="2" ry="2" fill="#F7D3A6" />
   <text class="hm-text" x="740" y="148" font-family="'SF Mono',monospace" font-size="10">More</text>
 
   <text class="hm-text" x="28" y="172" font-family="'SF Mono',monospace" font-size="11">94 contributions in the last year  ·  current streak 1d  ·  longest streak 15d</text>

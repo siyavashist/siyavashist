@@ -41,13 +41,13 @@ BOTTOM_PAD = 22
 
 FONT = "'SF Mono','Consolas','Menlo',monospace"
 
-BG = "#0d1117"
-BORDER = "#30363d"
-TITLE_BG = "#161b22"
-DOT_RED, DOT_YEL, DOT_GRN = "#ff5f56", "#ffbd2e", "#27c93f"
-KEY_COLOR = "#39d353"      # green, like the contribution graph accent
-VALUE_COLOR = "#c9d1d9"
-PROMPT_COLOR = "#58a6ff"
+BG = "#0B1220"
+BORDER = "#26324A"
+TITLE_BG = "#101A2E"
+DOT_RED, DOT_YEL, DOT_GRN = "#F2A59A", "#E3A66B", "#8FB08A"
+KEY_COLOR = "#E3A66B"      # amber from the sticker desk
+VALUE_COLOR = "#F3E8DA"
+PROMPT_COLOR = "#F2A59A"
 
 ROW_FADE_DUR = 0.5
 ROW_STAGGER = 0.18

@@ -22,9 +22,9 @@ STATIC = os.environ.get("STATIC") == "1"
 # none -> brightest. Level 0 (no contributions) is theme-adaptive via a CSS
 # class below; levels 1-5 (the green scale) stay fixed since they read fine
 # against either a light or dark page background.
-PALETTE = [None, "#0e4429", "#006d32", "#26a641", "#39d353", "#69f0a0"]
+PALETTE = [None, "#7A5230", "#A8743F", "#D19A5E", "#EDB87C", "#F7D3A6"]
 EMPTY_LIGHT = "#ebedf0"
-EMPTY_DARK = "#161b22"
+EMPTY_DARK = "#131C30"
 TEXT_LIGHT = "#57606a"
 TEXT_DARK = "#8b949e"
 
