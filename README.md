@@ -1,18 +1,18 @@
 <div align="center">
 
+<a href="https://learner.mycreds.ca/sharelink/b6d437d9-bb49-4585-ab31-8e6ecf4e1d77/836d9f42-fc93-4349-acd0-2e9bfc6dd691"><img src="https://img.shields.io/badge/York%20University-Cum%20Laude-D9A066?style=flat-square&labelColor=0B1220" /></a>
+<img src="https://img.shields.io/badge/Toronto-ON%2C%20Canada-E8A0A0?style=flat-square&labelColor=0B1220" />
+<a href="mailto:siyavashist67@gmail.com"><img src="https://img.shields.io/badge/Email-0B1220?style=flat-square&logo=gmail&logoColor=E8A0A0" /></a>
+<a href="https://www.linkedin.com/in/siyavashist"><img src="https://img.shields.io/badge/LinkedIn-9FC3E7?style=flat-square&logo=linkedin&logoColor=0B1220" alt="LinkedIn" /></a>
+
+<br>
+
 <img src="./hero.webp" width="340" alt="Animated illustration of Siya at her desk with a coffee, headphones and a laptop" />
 <img src="./info-card.svg" width="428" alt="Terminal card: role, focus, stack, highlights and location" />
 
 <br>
 
-<a href="https://learner.mycreds.ca/sharelink/b6d437d9-bb49-4585-ab31-8e6ecf4e1d77/836d9f42-fc93-4349-acd0-2e9bfc6dd691"><img src="https://img.shields.io/badge/York%20University-Cum%20Laude-D9A066?style=flat-square&labelColor=0B1220" /></a>
-<img src="https://img.shields.io/badge/Toronto-ON%2C%20Canada-E8A0A0?style=flat-square&labelColor=0B1220" />
-<a href="mailto:siyavashist67@gmail.com"><img src="https://img.shields.io/badge/Email-0B1220?style=flat-square&logo=gmail&logoColor=E8A0A0" /></a>
-<a href="https://www.linkedin.com/in/siyavashist"><img src="https://img.shields.io/badge/LinkedIn-0B1220?style=flat-square&logo=linkedin&logoColor=6FA3CF" /></a>
-
-<br>
-
-<a href="#certifications">Certifications</a> &nbsp;·&nbsp; <a href="#projects">Projects</a> &nbsp;·&nbsp; <a href="#experience">Experience</a> &nbsp;·&nbsp; <a href="#skills">Skills</a> &nbsp;·&nbsp; <a href="#activity">Activity</a>
+<a href="#certifications"><img src="./cards/nav-certifications.svg" alt="Certifications" /></a> <a href="#projects"><img src="./cards/nav-projects.svg" alt="Projects" /></a> <a href="#experience"><img src="./cards/nav-experience.svg" alt="Experience" /></a> <a href="#skills"><img src="./cards/nav-skills.svg" alt="Skills" /></a> <a href="#activity"><img src="./cards/nav-activity.svg" alt="Activity" /></a>
 
 </div>
 
